@@ -1,0 +1,16 @@
+# Core dependencies for Mobile AI Agent
+requests>=2.31.0
+Pillow>=10.0.0
+lxml>=4.9.0
+
+# Optional dependencies for enhanced functionality
+xmltodict>=0.13.0  # For XML parsing if needed
+adb-shell>=0.4.3   # Alternative ADB interface (optional)
+
+# Development dependencies (optional)
+pytest>=7.0.0      # For unit testing
+black>=23.0.0      # Code formatting
+flake8>=6.0.0      # Linting
+
+# Note: ADB (Android Debug Bridge) must be installed separately
+# Download from: https://developer.android.com/studio/command-line/adb
